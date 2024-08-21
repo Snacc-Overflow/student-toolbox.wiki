@@ -7,7 +7,6 @@ _This page maintains the minutes from any group meetings._
 * Work distribution: Adjusted distribution based upon function difficulty.
 * Issues: Creating initial issues and necessary labels.
 
-
 ### 14/08/2024
 * Revisit on 16/08/2024: Complete main functionality for assigned pages by next meeting.
 
@@ -41,7 +40,7 @@ _This page maintains the minutes from any group meetings._
   * Aaron: Create issue for persisting TODO items
   * Troy: Create contributions channel on discord
 
-## 21/08/2024
+### 21/08/2024
 * Planned for demo
   * Created document “Group 2 demo notes”
   * Assigned demo roles
