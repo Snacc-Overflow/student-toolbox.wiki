@@ -5,5 +5,7 @@ Snacc-Overflow has used [Snyk](https://www.google.com/aclk?sa=l&ai=DChcSEwjTzIK0
 During the development of the A1 assignment, Synk did not detect any vunerabilities in the project. A screenshot showing the Snyk project with no vulnerabilities detected is provided below.
 
 ![Screenshot 2024-08-21 at 9 19 16 PM](https://github.com/user-attachments/assets/f99ee119-c328-4da5-a3fc-ca2e373a3454)
-
  
+![Screenshot 2024-08-22 at 12 17 39 AM](https://github.com/user-attachments/assets/0ce12da2-77e0-434a-b524-1ed06d67aecc)
+
+![Screenshot 2024-08-22 at 12 19 11 AM](https://github.com/user-attachments/assets/7f723567-3aa3-4e12-889e-9b66ffa8326f)
