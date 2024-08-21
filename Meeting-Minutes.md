@@ -11,7 +11,6 @@ _This page maintains the minutes from any group meetings._
 ### 14/08/2024
 * Revisit on 16/08/2024: Complete main functionality for assigned pages by next meeting.
 
-
 ### 16/08/2024
 * Creation of global margins to use on all pages.
 * Assignment of dashboard task to a member.
