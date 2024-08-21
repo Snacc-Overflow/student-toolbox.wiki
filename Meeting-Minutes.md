@@ -30,3 +30,22 @@ _This page maintains the minutes from any group meetings._
 * Global Hamburger Menu/Avatar assigned to a member.
 * Team to meet again on 19/08/2024 to discuss implementing testing and demoing.
 
+### 19/08/2024
+* Reviewed marking criteria and created relevant issues
+* Testing
+  * Use Jest for testing and code coverage
+  * Use AI to generate tests
+* Decisions
+  * Convert SCSS files to CSS
+  * Convert JSX files to JS
+* Action Items
+  * Aaron: Create issue for persisting TODO items
+  * Troy: Create contributions channel on discord
+
+## 21/08/2024
+* Planned for demo
+  * Created document “Group 2 demo notes”
+  * Assigned demo roles
+* Aaron to submit A1 assignment
+
+
