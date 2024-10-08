@@ -8,7 +8,6 @@ _This page lists the contributors and their contributions. Details contain Githu
 * [minghan36](https://github.com/minghan36) - Ming Huang
 * [vniu740](https://github.com/vniu740) / VENXIA - Venxia Niu
 * [Deagle0422](https://github.com/Deagle0422) - Huaiwen Zhang
-
 * [hayley9080](https://github.com/hayley9080) - Hayley Smith
 * [y-sun311](https://github.com/y-sun311) - James Sun
 * [jessicafenwick](https://github.com/jessicafenwick) - Jessica Fenwick
