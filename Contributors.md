@@ -100,3 +100,15 @@ _This page lists the contributors and their contributions. Details contain Githu
 
 *Non-Technical Contributions*
 - Figma Design
+
+## Hayley Smith
+
+## James Sun
+
+## Jessica Fenwick
+
+## Reece Talopau
+
+## Rikki Noble
+
+## Ronak Patel
