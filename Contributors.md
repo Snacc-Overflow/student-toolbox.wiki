@@ -9,6 +9,13 @@ _This page lists the contributors and their contributions. Details contain Githu
 * [vniu740](https://github.com/vniu740) / VENXIA - Venxia Niu
 * [Deagle0422](https://github.com/Deagle0422) - Huaiwen Zhang
 
+* [hayley9080](https://github.com/hayley9080) - Hayley Smith
+* [y-sun311](https://github.com/y-sun311) - James Sun
+* [jessicafenwick](https://github.com/jessicafenwick) - Jessica Fenwick
+* [rtal831](https://github.com/rtal831) - Reece Talopau
+* [rnob843](https://github.com/rnob843) - Rikki Noble
+* [Ronak1605](https://github.com/Ronak1605) - Ronak Patel
+
 # Contributions
 
 ## Aaron Wornsop
