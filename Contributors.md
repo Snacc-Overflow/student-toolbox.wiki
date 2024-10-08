@@ -120,6 +120,9 @@ _This page lists the contributors and their contributions. Details contain Githu
 ## Jessica Fenwick
 
 ## Reece Talopau
+*Technical Contributions*
+- Refactor Styling 
+  - *Associated issues:* [#103](https://github.com/Snacc-Overflow/student-toolbox/issues/103)
 
 ## Rikki Noble
 
