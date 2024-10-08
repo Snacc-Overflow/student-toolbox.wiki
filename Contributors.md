@@ -103,17 +103,18 @@ _This page lists the contributors and their contributions. Details contain Githu
 
 ## Hayley Smith
 *Technical Contributions*
-- UI Design - Timetable
- - *Associated issues:* [#90](https://github.com/Snacc-Overflow/student-toolbox/issues/90)
-- UI Design - Login
- - *Associated issues:* [#94](https://github.com/Snacc-Overflow/student-toolbox/issues/94)
+- UI Design 
+  - *Associated issues:* [#90](https://github.com/Snacc-Overflow/student-toolbox/issues/90), [#94](https://github.com/Snacc-Overflow/student-toolbox/issues/94)
+- Refactor Styling 
+  - *Associated issues:* [#103](https://github.com/Snacc-Overflow/student-toolbox/issues/103)
 - Bug fixes
- - *Associated issues:* [#97](https://github.com/Snacc-Overflow/student-toolbox/issues/97)
+  - *Associated issues:* [#97](https://github.com/Snacc-Overflow/student-toolbox/issues/97)
+
 *Non-Technical Contributions*
 - Logo Design
- - *Associated issues:* [#111](https://github.com/Snacc-Overflow/student-toolbox/issues/111)
+  - *Associated issues:* [#111](https://github.com/Snacc-Overflow/student-toolbox/issues/111)
 - Documentation
- - *Associated issues:* [#99](https://github.com/Snacc-Overflow/student-toolbox/issues/99), [#110](https://github.com/Snacc-Overflow/student-toolbox/issues/110)
+  - *Associated issues:* [#99](https://github.com/Snacc-Overflow/student-toolbox/issues/99), [#110](https://github.com/Snacc-Overflow/student-toolbox/issues/110)
 
 ## James Sun
 
