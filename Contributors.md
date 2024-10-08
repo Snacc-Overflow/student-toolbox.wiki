@@ -106,7 +106,7 @@ _This page lists the contributors and their contributions. Details contain Githu
 - UI Design 
   - *Associated issues:* [#90](https://github.com/Snacc-Overflow/student-toolbox/issues/90), [#94](https://github.com/Snacc-Overflow/student-toolbox/issues/94)
 - Refactor Styling 
-  - *Associated issues:* [#103](https://github.com/Snacc-Overflow/student-toolbox/issues/103)
+  - *Associated issues:* [#100](https://github.com/Snacc-Overflow/student-toolbox/issues/103)
 - Bug fixes
   - *Associated issues:* [#97](https://github.com/Snacc-Overflow/student-toolbox/issues/97)
 
