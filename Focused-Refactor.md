@@ -42,6 +42,26 @@ For example, instead of hardcoding some of the frequently used colours across di
 ```
 This change allowed use to eliminate redundant code and improve consistency throughout components. 
 
+Another change which was implemented was the merging of scattered css files throughout each component. We found that finding the relevant css files was hard because it was not localised. By consolidating these files into a single, organized stylesheet, we improved the maintainability and discoverability of our styles. Now, all the relevant CSS can be easily accessed in one place, making it simpler to modify, debug, or extend styles as the project evolves. This approach also helped reduce file clutter and ensured that all components follow the same styling conventions.
+
+An example of this is follows:
+Previous hierarchy of Header component -
+Header
+   |___________________ Nav
+   |                    |_______________ Link
+   |__ anim.js          |___ index.js      |___ index.js
+   |__ header.css       |___ nav.css       |___ link.css
+   |__ index.js
+
+New hierarchy of Menu component (renamed Header to menu) - 
+  Menu
+   |___________________ Nav
+   |                    |_______________ Link
+   |__Styles            |___ index.js      |___ index.js
+         |___ menu.css  
+   |__ anim.js                   
+   |__ index.js
+
 ## How Maintainability Was Improved
 The primary benefit of using CSS variables is the **reduction of repetition**. Now developers can update varaibles in one place, ensuring consistency across the component. It also makes the intention behind each design desicion clearer, which helps both current and future developers in maintaining the codebase.
 
