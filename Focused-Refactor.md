@@ -45,8 +45,8 @@ This change allowed use to eliminate redundant code and improve consistency thro
 Another change which was implemented was the merging of scattered css files throughout each component. We found that finding the relevant css files was hard because it was not localised. By consolidating these files into a single, organized stylesheet, we improved the maintainability and discoverability of our styles. Now, all the relevant CSS can be easily accessed in one place, making it simpler to modify, debug, or extend styles as the project evolves. This approach also helped reduce file clutter and ensured that all components follow the same styling conventions.
 
 An example of this is follows:
-Previous hierarchy of Header component -
 ```
+Previous hierarchy of Header component -
 Header
    |___________________ Nav
    |                    |_______________ Link
