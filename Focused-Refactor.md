@@ -46,7 +46,7 @@ Another change which was implemented was the merging of scattered css files thro
 
 An example of this is follows:
 Previous hierarchy of Header component -
-'''
+```
 Header
    |___________________ Nav
    |                    |_______________ Link
@@ -62,7 +62,7 @@ New hierarchy of Menu component (renamed Header to menu) -
          |___ menu.css  
    |__ anim.js                   
    |__ index.js
-'''
+```
 
 ## How Maintainability Was Improved
 The primary benefit of using CSS variables is the **reduction of repetition**. Now developers can update varaibles in one place, ensuring consistency across the component. It also makes the intention behind each design desicion clearer, which helps both current and future developers in maintaining the codebase.
