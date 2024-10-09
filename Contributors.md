@@ -117,6 +117,16 @@ _This page lists the contributors and their contributions. Details contain Githu
 - Release and Release Notes
 
 ## James Sun
+*Technical Contributions*
+- Campus Map feature 
+  - *Associated issues:* [#107](https://github.com/Snacc-Overflow/student-toolbox/issues/107)
+- Fixed tablet responsive for campus map
+  - *Associated issues:* [#118](https://github.com/Snacc-Overflow/student-toolbox/issues/118)
+- Added responsive for Homepage 
+- *Associated issues:* [#92](https://github.com/Snacc-Overflow/student-toolbox/issues/92)
+
+*Non-Technical Contributions*
+- Pull request code reviews
 
 ## Jessica Fenwick
 *Technical Contributions*
