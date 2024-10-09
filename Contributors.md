@@ -128,8 +128,6 @@ _This page lists the contributors and their contributions. Details contain Githu
 
 
 *Non-Technical Contributions*
-- Logo Design
-  - *Associated issues:* [#111](https://github.com/Snacc-Overflow/student-toolbox/issues/111)
 - Documentation
   - *Associated issues:* [#110](https://github.com/Snacc-Overflow/student-toolbox/issues/110)
 
