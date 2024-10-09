@@ -137,3 +137,8 @@ _This page lists the contributors and their contributions. Details contain Githu
 ## Rikki Noble
 
 ## Ronak Patel
+*Technical Contributions*
+- Refactoring To-Do Page Styling
+  - *Associated Issues:* [#]
+- Mobile Friendly To-Do Page including global Navigation Button and Avatar
+  -
