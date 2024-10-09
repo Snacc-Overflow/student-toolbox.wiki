@@ -137,7 +137,7 @@ _This page lists the contributors and their contributions. Details contain Githu
 ## Rikki Noble
  *Technical Contributions*
 - Custom profile picture 
-  - *Associated PR:
+  - *Associated PR: #109
 
 ## Ronak Patel
 *Technical Contributions*
