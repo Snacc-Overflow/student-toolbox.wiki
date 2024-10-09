@@ -114,6 +114,7 @@ _This page lists the contributors and their contributions. Details contain Githu
   - *Associated issues:* [#111](https://github.com/Snacc-Overflow/student-toolbox/issues/111)
 - Documentation, Wiki Page
   - *Associated issues:* [#99](https://github.com/Snacc-Overflow/student-toolbox/issues/99), [#110](https://github.com/Snacc-Overflow/student-toolbox/issues/110)
+- Release and Release Notes
 
 ## James Sun
 
