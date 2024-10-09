@@ -139,6 +139,7 @@ _This page lists the contributors and their contributions. Details contain Githu
 ## Ronak Patel
 *Technical Contributions*
 - Refactoring To-Do Page Styling
-  - *Associated Issues:* [#]
+  - *Associated Issues:* [#89] (https://github.com/Snacc-Overflow/student-toolbox/issues/89)
 - Mobile Friendly To-Do Page including global Navigation Button and Avatar
-  - *Associated Issues:* [#]
+  - *Associated Issues:* [#105] (https://github.com/Snacc-Overflow/student-toolbox/issues/105)
+
