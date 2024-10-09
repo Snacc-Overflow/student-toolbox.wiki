@@ -137,7 +137,7 @@ _This page lists the contributors and their contributions. Details contain Githu
 ## Rikki Noble
  *Technical Contributions*
 - Custom profile picture 
-  - *Associated issues:* [#103](https://github.com/Snacc-Overflow/student-toolbox/issues/103)
+  - *Associated PR:
 
 ## Ronak Patel
 *Technical Contributions*
