@@ -129,13 +129,12 @@ _This page lists the contributors and their contributions. Details contain Githu
 - Quick Fix
   - *Associated PR:* #116
 
-
 *Non-Technical Contributions*
 - Documentation
   - *Associated issues:* [#110](https://github.com/Snacc-Overflow/student-toolbox/issues/110)
 
 ## Rikki Noble
- *Technical Contributions*
+*Technical Contributions*
 - Custom profile picture 
   - *Associated PR: #109
 
