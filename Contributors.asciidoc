@@ -118,6 +118,9 @@ _This page lists the contributors and their contributions. Details contain Githu
 ## James Sun
 
 ## Jessica Fenwick
+*Technical Contributions*
+- Mobile Friendly UI for GPA Calculator Page
+  - *Associated issues:* [#114](https://github.com/Snacc-Overflow/student-toolbox/issues/114)
 
 ## Reece Talopau
 *Technical Contributions*
