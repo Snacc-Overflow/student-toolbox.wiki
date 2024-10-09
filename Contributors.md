@@ -123,6 +123,11 @@ _This page lists the contributors and their contributions. Details contain Githu
 *Technical Contributions*
 - Refactor Styling 
   - *Associated issues:* [#103](https://github.com/Snacc-Overflow/student-toolbox/issues/103)
+*Non-Technical Contributions*
+- Quick Fix
+ - Associated PR:
+- Documentation
+ - *Associated issues:* [#110](https://github.com/Snacc-Overflow/student-toolbox/issues/110)
 
 ## Rikki Noble
 
